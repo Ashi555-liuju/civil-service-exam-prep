@@ -1,0 +1,46 @@
+{
+  "favorites": [],
+  "sentences": [
+    {
+      "id": "sentence-1781509201889-4xoss7",
+      "createdAt": "2026-06-15T07:40:01.889Z",
+      "authorName": "张明",
+      "category": "科技创新",
+      "content": "踩踩踩",
+      "source": "申论模拟练习"
+    }
+  ],
+  "predictions": [],
+  "experiences": [],
+  "studyTasks": [
+    {
+      "id": "task-1",
+      "timeSlot": "08:00 - 10:00",
+      "text": "行测数量关系与资料分析训练",
+      "checked": false,
+      "notes": "完成限时训练并整理错题原因。"
+    },
+    {
+      "id": "task-2",
+      "timeSlot": "14:00 - 17:00",
+      "text": "申论材料阅读与归纳概括",
+      "checked": false,
+      "notes": "练习提炼材料关键词、分层归纳和规范表达。"
+    },
+    {
+      "id": "task-3",
+      "timeSlot": "19:00 - 21:30",
+      "text": "时政热点复盘与面试表达",
+      "checked": false,
+      "notes": "围绕一个热点准备结构化答题提纲。"
+    }
+  ],
+  "checkins": [
+    {
+      "id": "checkin-1781508647060-xgsi1g",
+      "date": "2026-06-15",
+      "username": "自律自强",
+      "message": "今天又是奋斗的一天，申论真题已攻克！"
+    }
+  ]
+}
